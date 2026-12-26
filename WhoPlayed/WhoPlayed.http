@@ -1,0 +1,40 @@
+@WhoPlayed_HostAddress = http://localhost:5091
+
+GET {{WhoPlayed_HostAddress}}/api/players/search?name=lionel%20messi
+Accept: application/json
+
+###
+
+GET {{WhoPlayed_HostAddress}}/api/players/28003
+Accept: application/json
+
+###
+
+GET {{WhoPlayed_HostAddress}}/api/players/28003/career
+Accept: application/json
+
+###
+
+GET {{WhoPlayed_HostAddress}}/api/players/28003/stats
+Accept: application/json
+
+###
+
+GET {{WhoPlayed_HostAddress}}/api/players/28003/achievements
+Accept: application/json
+
+###
+
+GET {{WhoPlayed_HostAddress}}/api/game/round
+Accept: application/json
+
+###
+
+POST {{WhoPlayed_HostAddress}}/api/game/round/ROUND_ID/guess
+Content-Type: application/json
+
+{
+  "name": "Arda Güler"
+}
+
+###
